@@ -14,11 +14,11 @@
 </p>
 
 <!-- Name -->
-<h1 align="center">Ahmed Hisham 🎯</h1>
+<h1 align="center"> Ahmed Hisham Hasan </h1>
 
 <!-- Roles / Headline -->
 <p align="center">
-  🛡️ <b>Penetration Tester</b> | 🐛 <b>Bug Bounty Hunter</b> | ⚡ <b>Security Automation</b> | 💻 <b>.NET Backend Enthusiast</b>
+  🛡️ <b>Penetration Tester</b> | 🐛 <b>Bug Bounty Hunter</b> |  💻 <b>.NET Backend Enthusiast</b>
 </p>
 
 <!-- Social Badges -->

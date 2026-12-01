@@ -18,7 +18,7 @@
 
 <!-- Roles / Headline -->
 <p align="center">
-  🛡️ <b>Penetration Tester</b> | 🐛 <b>Bug Bounty Hunter</b> |  💻 <b>.NET Backend Enthusiast</b>
+  🛡️ 💻 <b>Network Engineer</b> | <b>Penetration Tester</b> | 🐛 <b>Bug Bounty Hunter</b>   
 </p>
 
 <!-- Social Badges -->
